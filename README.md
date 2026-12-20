@@ -10,7 +10,7 @@
 
 ## 🎯 Missions & objectifs
 
-- **Automatiser le quotidien des TPE/PME** : formulaires → devis → emails, veille concurrentielle, alertes et rapports — avec un retour mesuré en heures gagnées.
+- **Automatiser le quotidien des TPE/PME** : formulaires → devis → emails, veille concurrentielle, alertes et rapports — avec un retour mesuré en heures gagnés.
 - **Construire des outils simples et réellement utilisés** : applications web et Android, légères, hors ligne quand il le faut, publiées sur le Play Store.
 - **Faire tourner une infrastructure complète en autonomie** : VPS Linux, Docker, supervision, sauvegardes chiffrées, CI/CD — tout est documenté, versionné et automatisé.
 - **IA pragmatique** : LLM via API (Mistral) par défaut sur le serveur, sobriété ressources avant tout. En local, sur poste avec GPU, j'expérimente aussi Ollama quand la confidentialité ou le hors-ligne l'exigent : le bon outil au bon endroit.
